@@ -23,12 +23,8 @@
 6. [Features](#features)
 7. [Implemented Models](#implemented-models)
 8. [Results & Findings](#results--findings)
-9. [Installation & Setup](#installation--setup)
-10. [Usage Instructions](#usage-instructions)
-11. [Project Structure](#project-structure)
-12. [Group Members](#group-members)
-13. [Conclusion](#conclusion)
-14. [References](#references)
+9. [Conclusion](#conclusion)
+
 
 ---
 
